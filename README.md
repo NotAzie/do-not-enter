@@ -5,7 +5,7 @@
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-**YOU SHOULDN'T BE HERE.**
+**YOU SHOULDN'T BE HERE.** · **[Enter Live Experience](https://notazie.github.io/do-not-enter/)**
 
 This website contains classified information about entities that should not exist. Proceed at your own risk.
 
